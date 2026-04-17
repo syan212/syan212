@@ -1,6 +1,6 @@
 # Hello there
 
-I do silly coding for fun. Some of the stuff here is for unrelated business. I'm ok at coding and would appreciate any help. I know Python, HTML, CSS, Javascript, Typescript and a bit of Rust.
+I do silly coding for fun. Open to any help and/or collaboration.
 
 ### Github stats
 
