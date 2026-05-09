@@ -1,4 +1,4 @@
-# Hello there
+# Greetings!
 
 I do silly coding for fun. Open to any help and/or collaboration.
 
